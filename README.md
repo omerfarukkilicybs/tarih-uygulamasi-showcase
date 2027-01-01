@@ -4,6 +4,12 @@ An interactive historical storytelling, campaign map, and gamified learning web 
 
 > **Note:** This repository is a **public showcase** (documentation and architecture overview). The full source code and content pipeline remain in a private repository.
 
+## Live Demo
+
+- **Web App & API:** https://tarih-api.bravestone-9c428136.polandcentral.azurecontainerapps.io
+
+*(Hosted on Azure Container Apps with scale-to-zero; first load after idle may take 10–15 seconds.)*
+
 ---
 
 ## Highlights
